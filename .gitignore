@@ -1,0 +1,25 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Foundry / Solidity build artifacts
+contracts/out/
+contracts/cache/
+
+# Local configuration & credentials
+.env
+.env.*
+!.env.example
+
+# Temporary test logs & files
+/tmp/
+*.log
+*.bin
+/tmp/cipher_*
+/tmp/anvil.log
+/tmp/provider.log
+/tmp/client.log
+
+# OS metadata
+.DS_Store
+Thumbs.db

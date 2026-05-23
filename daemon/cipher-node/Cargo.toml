@@ -1,0 +1,20 @@
+[package]
+name = "cipher-node"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.38", features = ["full"] }
+clap = { version = "4.5.4", features = ["derive"] }
+ethers = { version = "2.0.14" }
+alloy = { version = "0.1.1", features = ["full"] }
+cipher-crypto = { path = "../cipher-crypto" }
+cipher-network = { path = "../cipher-network" }
+anyhow = "1.0.82"
+tracing = "0.1.40"
+tracing-subscriber = "0.3.18"
+rand = "0.8.5"
+hex = "0.4.3"
+secp256k1 = { version = "0.29.0", features = ["global-context"] }
+libp2p = { version = "0.53" }
+serde_json = "1.0.114"

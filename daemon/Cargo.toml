@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "cipher-crypto",
+    "cipher-network",
+    "cipher-node"
+]
+resolver = "2"
